@@ -65,6 +65,9 @@ keywords:
   - day
   - date
   - hdate
+  - timespan
+  - chem
+  - wavelength
   attributes:
   - line
   - path
